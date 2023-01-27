@@ -1,0 +1,1 @@
+Registro para el grupo 1
